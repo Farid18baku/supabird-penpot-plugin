@@ -1,6 +1,6 @@
 {
   "name": "SupaBird",
-  "description": "Turn the selected board into a social post: save it to your SupaBird drafts or schedule it.",
+  "description": "Turn the selected board into a social post: save it to your SupaBird drafts or schedule it. Needs a SupaBird account (paid, with a free trial).",
   "version": 2,
   "code": "plugin.js",
   "icon": "icon.png",
