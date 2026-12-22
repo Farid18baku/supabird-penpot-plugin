@@ -28,7 +28,7 @@ https://farid18baku.github.io/supabird-penpot-plugin/manifest.json
 - The API key, the text you are writing and your network choice are kept in this browser only (the plugin's local storage in Penpot).
 - The plugin talks to `api.supabird.io` and nothing else (enforced by a Content Security Policy). No analytics, no ads.
 - It exports only the boards you have selected. It asks for `content:read` and `allow:localstorage`, and never changes your file.
-- [Privacy policy](https://supabird.io/privacy) · [Terms](https://supabird.io/terms) · Support: farid@supabird.io
+- [Privacy policy](https://supabird.io/privacy) · [Terms](https://supabird.io/terms) · Support: [open an issue](https://github.com/Farid18baku/supabird-penpot-plugin/issues)
 
 ## Develop
 
