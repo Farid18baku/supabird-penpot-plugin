@@ -6,8 +6,10 @@ html.pp-dark, html.pp-dark body { background: #18181a; color-scheme: dark; }
 
 .sb-root.t-figma {
   --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --btn: #f35921; --btn-text: #fff;
   height: 100vh;
 }
+.sb-root.t-figma .sb-btn-ico { fill: #fff; }
 .pp-dark .sb-root.t-figma {
   --bg: #18181a; --surface: #212426; --chip: #212426; --tile: #2e3033; --border: #34363a; --hair: #2a2c2f;
   --text: #f4f4f5; --muted: #a2a5aa; --faint: #75787e; --btn: #f35921; --btn-text: #fff; --link: #7ab0ff; --bad: #f2786f;
