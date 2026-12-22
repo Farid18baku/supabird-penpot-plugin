@@ -1,0 +1,8 @@
+{
+  "name": "SupaBird",
+  "description": "Turn the selected board into a social post: save it to your SupaBird drafts or schedule it.",
+  "version": 2,
+  "code": "plugin.js",
+  "icon": "icon.png",
+  "permissions": ["content:read", "allow:localstorage"]
+}

@@ -1,0 +1,55 @@
+/* Penpot host styles on top of the SupaBird composer. Light and dark follow Penpot's theme (class pp-dark on
+   <html>, from ?theme= and the themechange event). */
+html, body { margin: 0; height: 100%; background: #fff; }
+html.pp-dark, html.pp-dark body { background: #18181a; color-scheme: dark; }
+[hidden] { display: none !important; }
+
+.sb-root.t-figma {
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  height: 100vh;
+}
+.pp-dark .sb-root.t-figma {
+  --bg: #18181a; --surface: #212426; --chip: #212426; --tile: #2e3033; --border: #34363a; --hair: #2a2c2f;
+  --text: #f4f4f5; --muted: #a2a5aa; --faint: #75787e; --btn: #f35921; --btn-text: #fff; --link: #7ab0ff; --bad: #f2786f;
+}
+.pp-dark .sb-root.t-figma .sb-btn-ico { fill: #fff; }
+
+/* Penpot already draws a title bar with the plugin name; this row carries the brand mark and Dashboard. */
+.pp-host { display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; font: 500 12px var(--font); border-bottom: 1px solid var(--hair); flex: none; }
+.pp-hi { width: 16px; height: 16px; border-radius: 4px; background: #f35921; display: grid; place-items: center; }
+.pp-hi-ico { width: 11px; height: 11px; fill: #fff; }
+.sb-root .pp-dash { margin-left: auto; color: var(--muted); font-size: 11px; display: inline-flex; align-items: center; gap: 3px; }
+.pp-dash:hover { color: var(--text); }
+.pp-main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+
+/* onboarding sits under the host row: skip its second logo and wordmark */
+.pp-onb .sb-bar .sb-logo, .pp-onb .sb-bar .sb-wm { display: none; }
+
+/* empty state */
+.pp-emptywrap { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.pp-empty { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 6px; padding: 30px; color: var(--muted); }
+.pp-box { width: 54px; height: 66px; border: 1.5px dashed var(--border); border-radius: 6px; margin-bottom: 8px; }
+.pp-empty b { color: var(--text); font-size: 13px; font-weight: 600; }
+.pp-disc { font-size: 11px; color: var(--muted); }
+.pp-disc:hover { color: var(--text); text-decoration: underline; }
+
+/* boards strip */
+.pp-strip { padding: 12px 14px 0; flex: none; }
+.pp-fmt { margin-left: auto; color: var(--accent); font-weight: 500; }
+.pp-fmt .sb-link { color: var(--muted); font-size: 11px; margin-left: 4px; }
+.pp-fmt .sb-link:hover { color: var(--text); text-decoration: underline; }
+.pp-boards { display: flex; gap: 7px; padding: 8px; overflow-x: auto; }
+.pp-f, .pp-more { flex: 0 0 calc((100% - 21px) / 4); aspect-ratio: 4 / 5; border-radius: 5px; position: relative; overflow: hidden; background: var(--tile); }
+.pp-f img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pp-f span { position: absolute; left: 5px; right: 5px; bottom: 4px; font-size: 9px; color: #fff; font-weight: 600; text-shadow: 0 1px 2px rgba(0,0,0,.55); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pp-more { background: none; border: 1px dashed var(--border); display: grid; place-items: center; color: var(--faint); font-size: 10px; text-align: center; padding: 4px; }
+.pp-warn { margin-top: 6px; font-size: 11px; color: var(--warn); }
+
+.pp-compose { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.pp-strip + .pp-compose .sb-body { padding-top: 10px; }
+/* the boards are the media: no Media button, no thumbnail strip with remove buttons inside the composer */
+.pp-compose [aria-label^="Add photos"], .pp-compose .sb-imgs { display: none; }
+/* boards are being exported again: don't let a stale post go out */
+.pp-exporting .sb-foot { pointer-events: none; opacity: .5; }
+
+.pp-empty code { font-size: 11px; word-break: break-all; color: var(--text); }
